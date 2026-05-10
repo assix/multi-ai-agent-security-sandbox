@@ -12,12 +12,12 @@ Multi-Agent Security Sandbox (MASS) is an open-source Dockerized environment des
 1. **Prerequisites:** Ensure [Docker](https://docs.docker.com/get-docker/) is installed and running on your system.
 2. **Installation via ClawHub:**
    ```bash
-   clawhub install <your-github-username>/Agent-SecuritySandbox
+   clawhub install assix/multi-ai-agent-security-sandbox
    ```
 3. **Manual Installation:**
    ```bash
-   git clone https://github.com/your-username/Agent-SecuritySandbox.git
-   cd Agent-SecuritySandbox
+   git clone https://github.com/assix/multi-ai-agent-security-sandbox.git
+   cd multi-ai-agent-security-sandbox
    ```
 
 ## Usage
