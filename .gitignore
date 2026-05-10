@@ -1,0 +1,5 @@
+*.skill
+dist/
+node_modules/
+.env
+.gemini/
