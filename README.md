@@ -1,6 +1,6 @@
-# Multi-Agent Security Sandbox (MASS)
+# Multi AI Agent Security Sandbox (MASS)
 
-Multi-Agent Security Sandbox (MASS) is an open-source Dockerized environment designed to securely test and monitor untrusted AI agent skills. This repository is formatted as a **ClawHub/OpenClaw Agent Skill**.
+Multi AI Agent Security Sandbox (MASS) is an open-source Dockerized environment designed to securely test and monitor untrusted AI agent skills. This repository is formatted as a **ClawHub/OpenClaw Agent Skill**.
 
 ## Features
 - **Ubuntu-based Sandbox:** A highly compatible and stable environment.
